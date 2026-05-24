@@ -1,0 +1,27 @@
+# PHP
+/vendor/
+/.idea/
+/.vscode/
+*.log
+*.cache
+*.env
+.env.local
+.env.*.local
+
+# XAMPP / Apache
+htdocs/**/tmp/
+htdocs/**/cache/
+*.pid
+
+# Composer
+composer.lock
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# PHPStorm / JetBrains
+.idea/
+
+# PHPStorm deployment cache
+deployment.xml
